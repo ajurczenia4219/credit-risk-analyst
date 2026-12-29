@@ -1,0 +1,21 @@
+{
+  "loans": {
+    "train": 204630,
+    "valid": 52347,
+    "test": 99917
+  },
+  "test_chargeoff_rate": 0.0852,
+  "accuracy_if_we_approve_everyone": 0.9148,
+  "logistic_regression": {
+    "roc_auc": 0.8625,
+    "pr_auc": 0.4555,
+    "brier": 0.0617,
+    "top_10pct_capture": 0.5359
+  },
+  "xgboost": {
+    "roc_auc": 0.9652,
+    "pr_auc": 0.7309,
+    "brier": 0.0365,
+    "top_10pct_capture": 0.7912
+  }
+}
